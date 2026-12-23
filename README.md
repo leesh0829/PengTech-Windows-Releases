@@ -1,2 +1,7 @@
-# PengTech-Windows-Releases
-Public PengTech Windows installers and update metadata only; application source remains local.
+<p align="center">
+  <img src="assets/icon.png" alt="PengTech icon" width="128" height="128" />
+</p>
+
+# PengTech Windows releases
+
+Public installer binaries and update metadata only. Application source remains local.
